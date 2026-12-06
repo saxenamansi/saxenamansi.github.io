@@ -27,10 +27,10 @@ author:
   name             : "Dr. Mansi Saxena"
   pronouns         : "she/her"  
   bio              : "AI Researcher"
-  location         : "Raleigh, North Carolina, United States"
+  location         : "United States"
   employer         : ""
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "msaxena4@ncsu.edu" 
 
   # Academic websites
   # academia         : # URL
@@ -66,7 +66,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : mansi-saxena1
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
