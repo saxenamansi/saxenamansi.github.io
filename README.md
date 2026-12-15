@@ -15,8 +15,12 @@ Python, PyTorch, Hugging Face, vLLM, SLURM, SQL, Git
 
 ## Links
 
-[Resume](https://saxenamansi.github.io/MansiSaxenaResume.pdf) | [CV](https://saxenamansi.github.io/MansiSaxenaCV.pdf) | [LinkedIn](https://www.linkedin.com/in/mansi-saxena1/) | [Google Scholar](https://scholar.google.com/citations?user=ikophzAAAAAJ) | [Email](mailto:msaxena4@ncsu.edu)
+[Resume](https://saxenamansi.github.io/MansiSaxenaResume.pdf) | [CV](https://saxenamansi.github.io/MansiSaxenaCV.pdf) | [LinkedIn](https://www.linkedin.com/in/mansi-saxena1/) | [Google Scholar](https://scholar.google.com/citations?user=ikophzAAAAAJ)
 
+
+## Contact me
+
+[msaxena4@ncsu.edu](mailto:msaxena4@ncsu.edu) | [saxenamansi.work@gmail.com](mailto:saxenamansi.work@gmail.com) | [immansi@gmail.com](mailto:immansi@gmail.com)
 ---
 
 Site built with the [Academic Pages](https://github.com/academicpages/academicpages.github.io) template.
