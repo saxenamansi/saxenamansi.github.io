@@ -9,8 +9,6 @@ redirect_from:
 
 I design metrics and experiments that show where LLMs fail, and I check them against human judgment. I have a PhD in Computer Science from NC State, and I'm looking for AI research and engineering roles.
 
-[Resume](/MansiSaxenaResume.pdf)
-
 ## Selected work
 
 - **LLM evaluation metric.** Scores harmful patterns in model output that standard safety evaluations miss. Validated with 200 human raters. [Code](https://github.com/saxenamansi/ExplicitBias-LLM-Evaluation)
