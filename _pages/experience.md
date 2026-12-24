@@ -1,9 +1,3 @@
----
-permalink: /experience/
-title: "Experience"
-author_profile: true
----
-
 ## PhD Researcher, LLM Evaluation
 **NC State University** | Aug 2022 – Oct 2026
 
