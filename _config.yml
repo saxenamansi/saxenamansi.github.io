@@ -28,7 +28,7 @@ author:
   pronouns         : "she/her"  
   bio              : "AI Researcher"
   location         : "United States"
-  employer         : ""
+  # employer         : ""
   uri              : # URL
   email_ncsu       : "msaxena4@ncsu.edu" 
   email_work       : "saxenamansi.work@gmail.com" 
