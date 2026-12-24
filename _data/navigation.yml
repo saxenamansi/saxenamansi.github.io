@@ -1,9 +1,21 @@
 main:
+  - title: "Research"
+    url: /research/
+
+  - title: "Collaborations"
+    url: /collaborations/
+
+  - title: "Projects"
+    url: /projects/
+
+  - title: "Experience"
+    url: /experience/
+
+  - title: "Publications"
+    url: /publications/
+
   - title: "Resume"
     url: /MansiSaxenaResume.pdf
 
   - title: "CV"
     url: /MansiSaxenaCV.pdf
-
-  - title: "Experience"
-    url: /experience/
