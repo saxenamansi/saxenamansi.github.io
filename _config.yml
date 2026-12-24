@@ -23,14 +23,15 @@ repository               : "saxenamansi/saxenamansi.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profilepicture.png"
   name             : "Dr. Mansi Saxena"
   pronouns         : "she/her"  
   bio              : "AI Researcher"
   location         : "United States"
   employer         : ""
   uri              : # URL
-  email            : "msaxena4@ncsu.edu" 
+  email_ncsu       : "msaxena4@ncsu.edu" 
+  email_work       : "saxenamansi.work@gmail.com" 
 
   # Academic websites
   # academia         : # URL
