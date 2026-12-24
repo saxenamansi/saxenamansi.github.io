@@ -2,12 +2,12 @@ main:
   - title: "Research"
     url: /research/
 
-  - title: "Collaborations"
-    url: /collaborations/
-
   - title: "Projects"
     url: /projects/
 
+  - title: "Teaching"
+    url: /teaching/
+    
   - title: "Experience"
     url: /experience/
 
