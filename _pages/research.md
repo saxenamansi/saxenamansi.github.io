@@ -1,11 +1,3 @@
----
-permalink: /research/
-title: "Research"
-author_profile: true
----
-
-[Doctoral research](#doctoral-research) · [Collaborations](#collaborations)
-
 ## Doctoral research
 
 My dissertation, *Benchmarking AI for Trauma Support: Victim-Blaming Myths in Narratives of Trauma*, was advised by Dr. Munindar Singh at NC State.
