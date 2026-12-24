@@ -1,9 +1,3 @@
----
-permalink: /teaching/
-title: "Teaching and Mentoring"
-author_profile: true
----
-
 ## Teaching Assistant, NC State University
 *Jan 2023 – May 2026*
 
